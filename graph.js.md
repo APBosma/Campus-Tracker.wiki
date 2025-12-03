@@ -10,7 +10,8 @@ This is basically our main. DO NOT DELETE THE WAY IT IS CALLED. The reason that 
 * createGraph(string, string[], string[], int[])
 
 The following lines are what allow this to work for everything:
-    ```let titleElement = document.getElementById("title")```
-    ```let graphName = titleElement.textContent;```
+
+`let titleElement = document.getElementById("title")`
+`let graphName = titleElement.textContent;`
 
 I made the h2 element that has the subtitle in each location's page have the id "title". This code gets the content of what is inside the h2 element with the id "title"
