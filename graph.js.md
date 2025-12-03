@@ -1,5 +1,3 @@
-# graph.js
-
 This will be a brief summary of how graph.js works so that if something breaks, you can take a look here to figure out what may have happened. I will organize things by function. Before I put anything, please keep in mind that `F12` is your friend. The first thing you should do to troubleshoot is hit `F12` so you can see the warning/error.
 
 ## document.addEventListener("DOMContentLoaded", function () {}
