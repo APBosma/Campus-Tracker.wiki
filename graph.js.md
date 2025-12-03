@@ -1,4 +1,4 @@
-### graph.js
+# graph.js
 
 This will be a brief summary of how graph.js works so that if something breaks, you can take a look here to figure out what may have happened. I will organize things by function. Before I put anything, please keep in mind that `F12` is your friend. The first thing you should do to troubleshoot is hit `F12` so you can see the warning/error.
 
@@ -20,6 +20,7 @@ I made the h2 element that has the subtitle in each location's page have the id 
 ## getTime(location)
 
 Parameters: location (string)
+
 Returns: A string array containing the hours the location is open
 
 If you can't tell, I love a switch statement. Why not nest them? `const d = new Date();` gets the current date for the switch statements with `d.getDay()`. `d.getDay()` gets the current day so the times match. The day is returned as an int from 0-6 with 0 being Sunday and 6 being Saturday. The first switch statement used gets the location and the second switch statement nested inside holds the times for each day. 
@@ -28,6 +29,7 @@ PLEASE PUT THE TIMES IN YOURSELF! I know it sucks because I already did it three
 ## setBarColors(hours)
 
 Parameters: hours (string[])
+
 Returns: A string array containing what colors each bar should be
 
 ```
@@ -49,6 +51,7 @@ The rest of the code sets the colors for the bars. The index of the color corres
 ## function createGraph(name, hours, barColors, data)
 
 Parameters: name (string), hours (string[]), barColors (string[]), data (int[])
+
 Returns: Nothing
 
 This makes the graph, you wouldn't believe it. I really wouldn't recommend changing any code in here without discussing it with me first. Name corresponds with the graph's label, hours sets the X-axis labels, barColors puts the color of the bars, and data sets the Y values for each bar. The graph variable grabs the canvas element that will become the graph so it can become what it is meant to be: A graph. Graph graph graph. Graphite. I am not even going to explain the little things that go into the call that actually makes the graph because that would encourage you to touch it. Don't do it without yapping to me. Also, all the names are very self explanatory so you shouldn't need an explanation from me.
